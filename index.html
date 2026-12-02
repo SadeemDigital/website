@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2269d8">
+  <title>مغامرات الرياضيات | الصف الأول</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="الرئيسية"><span class="brand-icon">🚀</span><span>مغامرات<br>الرياضيات</span></a>
+    <nav><a href="#games">الألعاب</a><a href="#my-progress">إنجازاتي</a><a href="#about">عن الموقع</a></nav>
+    <div class="grade-pill">⭐ الصف الأول</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">🌈 تعلّم • العب • تألّق</span>
+        <h1>مغامرات الرياضيات</h1>
+        <p>هل أنت مستعدّ لرحلة ممتعة في عالم الأرقام والأشكال؟</p>
+        <a class="primary-btn" href="#games">ابدأ المغامرة <span>▶</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="planet">🪐</div><div class="rocket">🚀</div><div class="star star-one">⭐</div>
+        <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="floating-number">١ ٢ ٣</div>
+      </div>
+    </section>
+
+    <section class="progress-section" id="my-progress">
+      <div><h2>🏆 إنجازاتي</h2><p>كل إجابة صحيحة تقرّبك من الفوز!</p></div>
+      <div class="progress-stats">
+        <div class="stat"><span>⭐</span><strong id="total-stars">0</strong><small>نجمة</small></div>
+        <div class="stat"><span>🎯</span><strong id="correct-count">0</strong><small>إجابة صحيحة</small></div>
+        <div class="stat"><span>🎮</span><strong id="played-count">0</strong><small>جولة مكتملة</small></div>
+      </div>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading"><div><span class="eyebrow">اختر لعبتك</span><h2>أي مغامرة ستختار اليوم؟</h2></div><span class="heading-star">✨</span></div>
+      <div class="game-grid">
+        <button class="game-card counting" data-game="counting">
+          <span class="card-emoji">🍎🍎🍎</span><span class="card-tag">المستوى ١</span>
+          <h3>عدّ الأعداد</h3><p>عدّ الأشياء واختر العدد الصحيح</p><span class="play-link">العب الآن ←</span>
+        </button>
+        <button class="game-card addition" data-game="addition">
+          <span class="card-emoji">➕🔢</span><span class="card-tag">المستوى ٢</span>
+          <h3>مملكة الجمع</h3><p>اجمع الأعداد واجمع النجوم</p><span class="play-link">العب الآن ←</span>
+        </button>
+        <button class="game-card subtraction" data-game="subtraction">
+          <span class="card-emoji">➖🧸</span><span class="card-tag">المستوى ٣</span>
+          <h3>كهف الطرح</h3><p>اكتشف كم بقي من الأشياء</p><span class="play-link">العب الآن ←</span>
+        </button>
+        <button class="game-card shapes" data-game="shapes">
+          <span class="card-emoji">🔺🟦🟢</span><span class="card-tag">المستوى ٤</span>
+          <h3>مدينة الأشكال</h3><p>تعرّف على الأشكال الهندسية</p><span class="play-link">العب الآن ←</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="game-panel hidden" id="game-panel" aria-live="polite">
+      <div class="panel-top">
+        <button class="back-btn" id="back-btn">→ العودة للألعاب</button>
+        <span class="round-pill" id="round-label">السؤال ١ من ٥</span>
+      </div>
+      <div class="question-area">
+        <div class="mascot" id="mascot">🦊</div>
+        <h2 id="question-title">هيا نلعب!</h2>
+        <div class="question-visual" id="question-visual"></div>
+        <p id="question-text">اختر الإجابة الصحيحة</p>
+        <div class="answers" id="answers"></div>
+        <p class="feedback" id="feedback" role="status"></p>
+        <button class="next-btn hidden" id="next-btn">السؤال التالي ⭐</button>
+      </div>
+    </section>
+
+    <section class="finish-panel hidden" id="finish-panel">
+      <div class="finish-emoji">🏆🎉</div><h2>أحسنت يا بطل!</h2>
+      <p id="finish-message">أنهيت المغامرة بنجاح.</p>
+      <div class="finish-score" id="finish-score">⭐ 0 من 5</div>
+      <button class="primary-btn" id="replay-btn">العب مرة أخرى ↻</button>
+      <button class="secondary-btn" id="choose-game-btn">اختر لعبة أخرى</button>
+    </section>
+
+    <section class="encouragement" id="about">
+      <span>💡</span><div><h2>أنت تستطيع!</h2><p>حاول مرة أخرى إذا أخطأت؛ فكل محاولة تعلّمك شيئًا جديدًا.</p></div><span class="rainbow">🌈</span>
+    </section>
+  </main>
+  <footer><span>🚀 مغامرات الرياضيات</span><span>صُمّم بحب لأبطال الصف الأول 💙</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
